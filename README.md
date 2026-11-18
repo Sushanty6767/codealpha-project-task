@@ -59,3 +59,7 @@ Develop classification models that identify disease risk from patient data and c
 ## Repository Status
 
 This repository contains the internship project requirements and will be updated with notebooks, source code, datasets or dataset references, evaluation results, and project documentation as the work progresses.
+
+## Project Folders
+
+- [`task-1-credit-scoring-model`](task-1-credit-scoring-model/) - Creditworthiness classification using Logistic Regression, Decision Tree, and Random Forest.
